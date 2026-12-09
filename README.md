@@ -82,5 +82,5 @@ Breakdown of repeat, one-time, and non-purchasing customers along with average r
 ## Repository Structure
 
 - [README.md](README.md) — Concise business case study summarizing the problem, findings, recommendations, and dashboard.
-- [ecommerce_analysis.ipynb](ecommerce_analysis.ipynb) — Python notebook for data cleaning, validation, and database preparation.
+- [ecommerce_merged_dataset_analysis.ipynb](ecommerce_merged_dataset_analysis.ipynb) — Python notebook for data cleaning, validation, and database preparation.
 - [Screenshots/](Screenshots/) — Exported Power BI dashboard views (`7` PNG images).
