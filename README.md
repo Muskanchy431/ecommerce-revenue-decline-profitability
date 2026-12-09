@@ -4,11 +4,14 @@
 
 After maintaining relatively stable annual revenue between **$0.81M and $0.85M from 2020 to 2024**, the business experienced a noticeable slowdown in **2025**, with revenue dropping to **$0.71M** and profit falling from **$289K to $252K**.
 
-This project investigates 
-1) what drove the 2025 revenue decline?
-2) how different discount levels relate to profit margins?
-3) where shoppers drop off in the purchase funnel?
-4)  which customer segments, acquisition channels, and product categories matter most for profitability?                 The focus is on **revenue decline and profitability opportunities**—not verified operational revenue leakage such as payment failures or billing errors, which are outside the available data.
+This project investigates:
+
+1. **What drove the 2025 revenue decline?**
+2. **How do different discount levels relate to profit margins?**
+3. **Where do shoppers drop off in the purchase funnel?**
+4. **Which customer segments, acquisition channels, and product categories matter most for profitability?**
+
+*Scope note: This analysis focuses on commercial revenue decline and margin opportunities—not verified operational revenue leakage (such as payment failures or billing errors), which fall outside the available dataset.*
 
 ---
 
